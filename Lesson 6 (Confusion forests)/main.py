@@ -33,7 +33,7 @@ df["Result"] = df["Result"].map({
 X = df.drop("Result",axis=1)
 Y = df["Result"]
 
-xtrain,ytrain,xtest,ytest = train_test_split(
+xtrain,xtest,ytrain,ytest = train_test_split(
     X,Y,
     test_size=0.2,
     random_state=42,
